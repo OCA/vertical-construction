@@ -245,15 +245,15 @@ CERTIFICACIÓN ] | [ FECHA CERTIFICACIÓN ] | [ URL_BASE ] |</field>
     </record>
 
     <function name="get_regular_expression" model="bc3.version.register">
-            <value eval="[ref('bc3_importer.bc3_register_c')]" />
+        <value eval="[ref('bc3_importer.bc3_register_c')]" />
     </function>
     <function name="get_regular_expression" model="bc3.version.register">
-            <value eval="[ref('bc3_importer.bc3_register_d')]" />
+        <value eval="[ref('bc3_importer.bc3_register_d')]" />
     </function>
     <function name="get_regular_expression" model="bc3.version.register">
-            <value eval="[ref('bc3_importer.bc3_register_v')]" />
+        <value eval="[ref('bc3_importer.bc3_register_v')]" />
     </function>
     <function name="get_regular_expression" model="bc3.version.register">
-            <value eval="[ref('bc3_importer.bc3_register_t')]" />
+        <value eval="[ref('bc3_importer.bc3_register_t')]" />
     </function>
 </odoo>
