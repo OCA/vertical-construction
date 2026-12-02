@@ -3,7 +3,7 @@ import re
 
 from iteration_utilities import duplicates
 
-from odoo import _, api, fields, models
+from odoo import api, fields, models
 from odoo.exceptions import ValidationError
 
 _logger = logging.getLogger(__name__)
@@ -24,7 +24,7 @@ class Bc3Version(models.Model):
             if record.register_ids:
                 register_name = record.register_ids.mapped("name")
                 if len(list(duplicates(register_name))) > 0:
-                    raise ValidationError(_("Register name should unique"))
+                    raise ValidationError(self.env._("Register name should unique"))
 
 
 class Bc3VersionRegister(models.Model):
@@ -76,7 +76,7 @@ class Bc3VersionRegister(models.Model):
                 self.rule_ids.filtered(lambda x: not x.is_child)
             ):
                 raise ValidationError(
-                    _("Error in register description or not enough rules")
+                    self.env._("Error in register description or not enough rules")
                 )
             i = 0
             for rule in self.rule_ids.filtered(lambda x: not x.is_child):
@@ -118,7 +118,7 @@ class Bc3VersionRegisterRule(models.Model):
     primary_key = fields.Boolean("Primary key")
     field_ids = fields.Many2many(
         "ir.model.fields",
-        string="Field",
+        string="Fields",
         domain=[
             (
                 "ttype",

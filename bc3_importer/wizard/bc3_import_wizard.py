@@ -7,7 +7,7 @@ from datetime import datetime
 
 import chardet
 
-from odoo import _, api, fields, models
+from odoo import api, fields, models
 from odoo.exceptions import UserError, ValidationError
 
 BC3_PRODUCTS = {}
@@ -100,9 +100,8 @@ class BC3ImportWizard(models.TransientModel):
         for register in measurement_registers:
             self._parse_measurement_register(register)
         return {
-            "name": _("Show Sale Order"),
+            "name": self.env._("Show Sale Order"),
             "type": "ir.actions.act_window",
-            "view_type": "form",
             "view_mode": "form",
             "res_model": "sale.order",
             "views": [(self.env.ref("sale.view_order_form").id, "form")],
@@ -262,7 +261,7 @@ class BC3ImportWizard(models.TransientModel):
                     code_temp = code
                 product = self.env["product.template"].create(
                     {
-                        "name": _("Dynamic Product ") + code_temp,
+                        "name": self.env._("Dynamic Product %s", code_temp),
                         "default_code": code_temp,
                     }
                 )
@@ -821,7 +820,7 @@ class BC3ImportWizard(models.TransientModel):
                 )
                 i += 1
         else:
-            raise ValidationError(_("Parsing error, missing data"))
+            raise ValidationError(self.env._("Parsing error, missing data"))
         if len(parser_result) > 0:
             final_result = []
             for i in parser_result:
@@ -851,7 +850,7 @@ class BC3ImportWizard(models.TransientModel):
 
                 render_func = getattr(self, "_parse_register_edit_" + model, None)
                 if not render_func:
-                    raise UserError(_("Error parsing the file"))
+                    raise UserError(self.env._("Error parsing the file"))
                 render_func(
                     final_result,
                     register_rules,
@@ -918,7 +917,7 @@ class BC3ImportWizard(models.TransientModel):
                     register_line.pop()
             render_func = getattr(self, "_parse_register_" + model, None)
             if not render_func:
-                raise UserError(_("Error parsing the file"))
+                raise UserError(self.env._("Error parsing the file"))
 
             self._parse_register_data(
                 register_rules, register_line, current_register, model, render_func
@@ -986,21 +985,21 @@ class BC3ImportWizard(models.TransientModel):
         comment = comment.strip()
         segments = [comment] if comment else []
         if units is not None:
-            segments.append(_("%(qty)g (units)") % {"qty": units})
+            segments.append(self.env._("%(qty)g (units)", qty=units))
         dims = []
         if length is not None:
-            dims.append(_("%(l)s (length)") % {"l": length})
+            dims.append(self.env._("%(l)s (length)", l=length))
         if width is not None:
-            dims.append(_("%(w)s (width)") % {"w": width})
+            dims.append(self.env._("%(w)s (width)", w=width))
         if height is not None:
-            dims.append(_("%(h)s (height)") % {"h": height})
+            dims.append(self.env._("%(h)s (height)", h=height))
         if dims:
             segments.append(" x ".join(dims))
         used = [value for value in (units, length, width, height) if value is not None]
         # In a type 3 row the comment is the expression that gives the partial
         if used and row_type.strip() != "3":
             partial = math.prod(used)
-            segments.append(_("Partial: %(partial).2f") % {"partial": partial})
+            segments.append(self.env._("Partial: %(partial).2f", partial=partial))
         return " | ".join(segments) or False
 
     # Parseo

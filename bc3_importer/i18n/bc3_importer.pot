@@ -280,7 +280,7 @@ msgstr ""
 #. odoo-python
 #: code:addons/bc3_importer/wizard/bc3_import_wizard.py:0
 #, python-format
-msgid "Dynamic Product "
+msgid "Dynamic Product %s"
 msgstr ""
 
 #. module: bc3_importer

@@ -283,8 +283,8 @@ msgstr "Nome visualizzato"
 #. odoo-python
 #: code:addons/bc3_importer/wizard/bc3_import_wizard.py:0
 #, python-format
-msgid "Dynamic Product "
-msgstr "Prodotto dinamico "
+msgid "Dynamic Product %s"
+msgstr "Prodotto dinamico %s"
 
 #. module: bc3_importer
 #. odoo-python

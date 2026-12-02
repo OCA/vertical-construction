@@ -4,7 +4,7 @@
     <record id="bc3_version_action" model="ir.actions.act_window">
         <field name="name">BC3 Version</field>
         <field name="res_model">bc3.version</field>
-        <field name="view_mode">tree,form</field>
+        <field name="view_mode">list,form</field>
         <field name="help" type="html">
             <p class="o_view_nocontent_smiling_face">
                 No bc3 version found. Let's create one!
@@ -33,9 +33,9 @@
         <field name="name">bc3.version.tree</field>
         <field name="model">bc3.version</field>
         <field name="arch" type="xml">
-            <tree sample="1">
+            <list sample="1">
                 <field name="name" />
-            </tree>
+            </list>
         </field>
     </record>
     <menuitem
@@ -57,7 +57,7 @@
     <record id="bc3_version_register_action" model="ir.actions.act_window">
         <field name="name">Version Register</field>
         <field name="res_model">bc3.version.register</field>
-        <field name="view_mode">tree,form</field>
+        <field name="view_mode">list,form</field>
         <field name="help" type="html">
             <p class="o_view_nocontent_smiling_face">
                 No register found. Let's create one!
@@ -84,10 +84,9 @@
                     </group>
                     <group string="Rules">
                         <field name="rule_ids">
-                            <tree editable="bottom">
+                            <list editable="bottom">
                                 <field name="sequence" widget="handle" />
                                 <field name="field_id" />
-                                <field name="model_id" invisible="1" />
                                 <field name="is_child" />
                                 <field name="regular_expression" />
                                 <field
@@ -95,7 +94,7 @@
                                     column_invisible="parent.edit_existent == False"
                                 />
                                 <field name="primary_key" />
-                            </tree>
+                            </list>
                         </field>
                     </group>
                 </sheet>
@@ -106,16 +105,16 @@
         <field name="name">bc3.version.register.tree</field>
         <field name="model">bc3.version.register</field>
         <field name="arch" type="xml">
-            <tree sample="1">
+            <list sample="1">
                 <field name="name" />
-            </tree>
+            </list>
         </field>
     </record>
     <!-- BC3 Version Register Rule-->
     <record id="bc3_version_register_rule_action" model="ir.actions.act_window">
         <field name="name">Register Rule</field>
         <field name="res_model">bc3.version.register.rule</field>
-        <field name="view_mode">tree,form</field>
+        <field name="view_mode">list,form</field>
         <field name="help" type="html">
             <p class="o_view_nocontent_smiling_face">
                 No register rule found. Let's create one!
@@ -132,16 +131,8 @@
                     <group>
                         <group>
                             <field name="field_id" />
-                            <field name="model_id" invisible="1" />
-                            <field name="register_id" readonly="1" invisible="1" />
-                            <field
-                                name="field_ids"
-                                column_invisible="parent.edit_existent == False"
-                            />
-                            <field
-                                name="primary_key"
-                                column_invisible="parent.edit_existent == False"
-                            />
+                            <field name="field_ids" />
+                            <field name="primary_key" />
                         </group>
                     </group>
                 </sheet>
@@ -152,10 +143,10 @@
         <field name="name">bc3.version.register.rule.tree</field>
         <field name="model">bc3.version.register.rule</field>
         <field name="arch" type="xml">
-            <tree sample="1">
+            <list sample="1">
                 <field name="sequence" widget="handle" />
                 <field name="field_id" />
-            </tree>
+            </list>
         </field>
     </record>
 </odoo>
