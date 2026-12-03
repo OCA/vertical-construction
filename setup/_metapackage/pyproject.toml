@@ -1,0 +1,11 @@
+[project]
+name = "odoo-addons-oca-vertical-construction"
+version = "18.0.20261203.0"
+dependencies = [
+    "odoo-addon-bc3_importer==18.0.*",
+]
+classifiers=[
+    "Programming Language :: Python",
+    "Framework :: Odoo",
+    "Framework :: Odoo :: 18.0",
+]
