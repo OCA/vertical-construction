@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo noupdate="1">
+
+    <!-- Multi - Company Rules -->
+    <record id="certification_comp_rule" model="ir.rule">
+        <field name="name">Certification multi-company</field>
+        <field name="model_id" ref="model_order_certification" />
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+
+    <record id="certification_line_comp_rule" model="ir.rule">
+        <field name="name">Certification Line multi-company</field>
+        <field name="model_id" ref="model_certification_line" />
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+
+    <!-- Salesman Rules -->
+    <record id="order_certification_personal_rule" model="ir.rule">
+        <field name="name">Personal Certifications</field>
+        <field name="model_id" ref="model_order_certification" />
+        <field
+            name="domain_force"
+        >['|', ('order_id.user_id', '=', user.id), ('order_id.user_id', '=', False)]</field>
+        <field name="groups" eval="[(4, ref('sales_team.group_sale_salesman'))]" />
+    </record>
+
+    <record id="order_certification_see_all" model="ir.rule">
+        <field name="name">All Certifications</field>
+        <field name="model_id" ref="model_order_certification" />
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field
+            name="groups"
+            eval="[(4, ref('sales_team.group_sale_salesman_all_leads'))]"
+        />
+    </record>
+
+    <record id="certification_line_personal_rule" model="ir.rule">
+        <field name="name">Personal Certification Lines</field>
+        <field name="model_id" ref="model_certification_line" />
+        <field
+            name="domain_force"
+        >['|', ('certification_id.order_id.user_id', '=', user.id), ('certification_id.order_id.user_id', '=', False)]</field>
+        <field name="groups" eval="[(4, ref('sales_team.group_sale_salesman'))]" />
+    </record>
+
+    <record id="certification_line_see_all" model="ir.rule">
+        <field name="name">All Certification Lines</field>
+        <field name="model_id" ref="model_certification_line" />
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field
+            name="groups"
+            eval="[(4, ref('sales_team.group_sale_salesman_all_leads'))]"
+        />
+    </record>
+
+</odoo>
