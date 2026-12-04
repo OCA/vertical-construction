@@ -22,6 +22,7 @@ Available addons
 addon | version | maintainers | summary
 --- | --- | --- | ---
 [bc3_importer](bc3_importer/) | 17.0.1.0.0 |  | BC3 files importer
+[sale_certification](sale_certification/) | 17.0.1.0.0 | <a href='https://github.com/edescalona'><img src='https://github.com/edescalona.png' width='32' height='32' style='border-radius:50%;' alt='edescalona'/></a> | This module allows to certificate sales orders in a construction context
 
 [//]: # (end addons)
 

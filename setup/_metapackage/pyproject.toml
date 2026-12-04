@@ -1,8 +1,9 @@
 [project]
 name = "odoo-addons-oca-vertical-construction"
-version = "17.0.20261023.0"
+version = "17.0.20261204.0"
 dependencies = [
     "odoo-addon-bc3_importer>=17.0dev,<17.1dev",
+    "odoo-addon-sale_certification>=17.0dev,<17.1dev",
 ]
 classifiers=[
     "Programming Language :: Python",
