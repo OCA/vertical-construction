@@ -6,162 +6,164 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 17.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: it\n"
+"PO-Revision-Date: 2026-12-08 11:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "<span>Certification # </span>"
-msgstr ""
+msgstr "<span>Certificazione n° </span>"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification_summary_totals
 msgid "<span>Taxes:</span>"
-msgstr ""
+msgstr "<span>Imposte:</span>"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification_summary_totals
 msgid "<span>Total:</span>"
-msgstr ""
+msgstr "<span>Totale:</span>"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification_summary_totals
 msgid "<span>Untaxed:</span>"
-msgstr ""
+msgstr "<span>Imponibile:</span>"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "<strong>Company:</strong><br/>"
-msgstr ""
+msgstr "<strong>Azienda:</strong><br/>"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "<strong>Date:</strong><br/>"
-msgstr ""
+msgstr "<strong>Data:</strong><br/>"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "<strong>Shipping Address:</strong>"
-msgstr ""
+msgstr "<strong>Indirizzo di spedizione:</strong>"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "<strong>Taxes</strong>"
-msgstr ""
+msgstr "<strong>Imposte</strong>"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "<strong>Total</strong>"
-msgstr ""
+msgstr "<strong>Totale</strong>"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "<strong>Untaxed Amount</strong>"
-msgstr ""
+msgstr "<strong>Imponibile</strong>"
 
 #. module: sale_certification
 #: model:ir.model,name:sale_certification.model_account_move_reversal
 msgid "Account Move Reversal"
-msgstr ""
+msgstr "Storno movimento contabile"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__message_needaction
 msgid "Action Needed"
-msgstr ""
+msgstr "Azione richiesta"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__activity_ids
 msgid "Activities"
-msgstr ""
+msgstr "Attività"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__activity_exception_decoration
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Decorazione eccezione attività"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__activity_state
 msgid "Activity State"
-msgstr ""
+msgstr "Stato attività"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__activity_type_icon
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icona tipo attività"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_order_certifications_form
 msgid "Add a note"
-msgstr ""
+msgstr "Aggiungi una nota"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_order_certifications_form
 msgid "Add a product"
-msgstr ""
+msgstr "Aggiungi un prodotto"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_order_certifications_form
 msgid "Add a section"
-msgstr ""
+msgstr "Aggiungi una sezione"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "Amount"
-msgstr ""
+msgstr "Importo"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_invoice_wizard__retention_monies
 msgid "Apply Retention Monies"
-msgstr ""
+msgstr "Applica ritenuta di garanzia"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_order_certifications_form
 msgid "Are you sure you want to cancel this certification?"
-msgstr ""
+msgstr "Annullare questa certificazione?"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__message_attachment_count
 msgid "Attachment Count"
-msgstr ""
+msgstr "Conteggio allegati"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_order_certifications_form
 msgid "Back to Draft"
-msgstr ""
+msgstr "Riporta in bozza"
 
 #. module: sale_certification
 #: model:ir.model,name:sale_certification.model_order_certification
 msgid "Base model to define a certification"
-msgstr ""
+msgstr "Modello base per definire una certificazione"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "CERT/0000"
-msgstr ""
+msgstr "CERT/0000"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_certification_invoice_wizard_form
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_certification_wizard_form
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_order_certifications_form
 msgid "Cancel"
-msgstr ""
+msgstr "Annulla"
 
 #. module: sale_certification
 #. odoo-python
 #: code:addons/sale_certification/models/order_certification.py:0
 #, python-format
 msgid "Cancel the invoices of these certifications first: %(names)s"
-msgstr ""
+msgstr "Annullare prima le fatture di queste certificazioni: %(names)s"
 
 #. module: sale_certification
 #: model:ir.model.fields.selection,name:sale_certification.selection__order_certification__state__cancel
 msgid "Cancelled"
-msgstr ""
+msgstr "Annullato"
 
 #. module: sale_certification
 #. odoo-python
@@ -171,16 +173,19 @@ msgid ""
 "Cannot create a certification. No items are available to certify.\n"
 "\n"
 msgstr ""
+"Impossibile creare una certificazione. Nessun elemento disponibile da "
+"certificare.\n"
+"\n"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_wizard__chapter_ids
 msgid "Certifiable Chapters"
-msgstr ""
+msgstr "Capitoli certificabili"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_sale_order_line__certifiable_quantity
 msgid "Certifiable Quantity"
-msgstr ""
+msgstr "Quantità certificabile"
 
 #. module: sale_certification
 #. odoo-python
@@ -188,16 +193,18 @@ msgstr ""
 #, python-format
 msgid "Certifiable orders are invoiced from their certifications: %(names)s"
 msgstr ""
+"Gli ordini certificabili vengono fatturati dalle relative certificazioni: %"
+"(names)s"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_sale_order__is_certifiable
 msgid "Certifiable?"
-msgstr ""
+msgstr "Certificabile?"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_order_form_certify
 msgid "Certificate"
-msgstr ""
+msgstr "Certifica"
 
 #. module: sale_certification
 #: model:ir.actions.act_window,name:sale_certification.order_certification_action
@@ -205,7 +212,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__name
 #: model:ir.ui.menu,name:sale_certification.order_certification_menu_action
 msgid "Certification"
-msgstr ""
+msgstr "Certificazione"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_account_bank_statement_line__certification_count
@@ -213,32 +220,32 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_certification.field_account_payment__certification_count
 #: model:ir.model.fields,field_description:sale_certification.field_sale_order__certification_count
 msgid "Certification Count"
-msgstr ""
+msgstr "Conteggio certificazioni"
 
 #. module: sale_certification
 #: model:ir.model,name:sale_certification.model_certification_line
 msgid "Certification Line"
-msgstr ""
+msgstr "Riga certificazione"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_account_move_line__certification_line_ids
 msgid "Certification Lines"
-msgstr ""
+msgstr "Righe certificazione"
 
 #. module: sale_certification
 #: model:ir.actions.report,name:sale_certification.action_report_order_certification
 msgid "Certification Report"
-msgstr ""
+msgstr "Report certificazione"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_line__state
 msgid "Certification Status"
-msgstr ""
+msgstr "Stato certificazione"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_wizard__certification_type
 msgid "Certification Type"
-msgstr ""
+msgstr "Tipo certificazione"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_sale_order__certification_ids
@@ -248,90 +255,90 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:sale_certification.account_invoice_form
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_order_form_certify
 msgid "Certifications"
-msgstr ""
+msgstr "Certificazioni"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_order_form_certify
 msgid "Certified"
-msgstr ""
+msgstr "Certificato"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__chapter_cert_ids
 msgid "Certified Chapters"
-msgstr ""
+msgstr "Capitoli certificati"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_sale_order_line__certified_lines
 msgid "Certified Lines"
-msgstr ""
+msgstr "Righe certificate"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_sale_order__certified_percentage
 msgid "Certified Quantities"
-msgstr ""
+msgstr "Quantità certificate"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_sale_order_line__qty_certified
 msgid "Certified Quantity"
-msgstr ""
+msgstr "Quantità certificata"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_sale_order_line__certified_status
 msgid "Certify Status"
-msgstr ""
+msgstr "Stato certificazione"
 
 #. module: sale_certification
 #: model:ir.model.fields.selection,name:sale_certification.selection__certification_wizard__certification_type__chapters
 msgid "Chapters"
-msgstr ""
+msgstr "Capitoli"
 
 #. module: sale_certification
 #: model:ir.model.fields,help:sale_certification.field_sale_order__is_certifiable
 msgid "Check if the order is in a state that allows to create certifications"
-msgstr ""
+msgstr "Indica se l'ordine è in uno stato che consente di creare certificazioni"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_line__company_id
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__company_id
 msgid "Company"
-msgstr ""
+msgstr "Azienda"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_order_certifications_form
 msgid "Confirm"
-msgstr ""
+msgstr "Conferma"
 
 #. module: sale_certification
 #: model:ir.model.fields.selection,name:sale_certification.selection__order_certification__state__confirmed
 msgid "Confirmed"
-msgstr ""
+msgstr "Confermato"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_certification_invoice_wizard_form
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_certification_wizard_form
 msgid "Create"
-msgstr ""
+msgstr "Crea"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_certification_invoice_wizard_form
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_certification_wizard_form
 msgid "Create Certification"
-msgstr ""
+msgstr "Crea certificazione"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_order_certifications_form
 msgid "Create Invoice"
-msgstr ""
+msgstr "Crea fattura"
 
 #. module: sale_certification
 #: model:ir.actions.act_window,name:sale_certification.action_view_certification_invoice_wizard
 msgid "Create Invoices"
-msgstr ""
+msgstr "Crea fatture"
 
 #. module: sale_certification
 #: model:ir.actions.act_window,name:sale_certification.action_view_certification_wizard
 msgid "Create certifications"
-msgstr ""
+msgstr "Crea certificazioni"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_invoice_wizard__create_uid
@@ -339,7 +346,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_certification.field_certification_wizard__create_uid
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__create_uid
 msgid "Created by"
-msgstr ""
+msgstr "Creato da"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_invoice_wizard__create_date
@@ -347,23 +354,23 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_certification.field_certification_wizard__create_date
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__create_date
 msgid "Created on"
-msgstr ""
+msgstr "Creato il"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__certification_date
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_line__name
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "Description"
-msgstr ""
+msgstr "Descrizione"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "Disc.%"
-msgstr ""
+msgstr "Sconto %"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_invoice_wizard__display_name
@@ -371,48 +378,48 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_certification.field_certification_wizard__display_name
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "Nome visualizzato"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_line__display_type
 msgid "Display Type"
-msgstr ""
+msgstr "Tipo di visualizzazione"
 
 #. module: sale_certification
 #: model:ir.model.fields.selection,name:sale_certification.selection__order_certification__state__draft
 msgid "Draft"
-msgstr ""
+msgstr "Bozza"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__message_follower_ids
 msgid "Followers"
-msgstr ""
+msgstr "Seguito da"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__message_partner_ids
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Seguito da (partner)"
 
 #. module: sale_certification
 #: model:ir.model.fields,help:sale_certification.field_order_certification__activity_type_icon
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icona Font Awesome, es. fa-tasks"
 
 #. module: sale_certification
 #: model:ir.model.fields.selection,name:sale_certification.selection__sale_order_line__certified_status__certified
 msgid "Fully Certified"
-msgstr ""
+msgstr "Interamente certificato"
 
 #. module: sale_certification
 #: model:ir.model.fields.selection,name:sale_certification.selection__certification_line__invoice_status__invoiced
 #: model:ir.model.fields.selection,name:sale_certification.selection__order_certification__invoice_status__invoiced
 msgid "Fully Invoiced"
-msgstr ""
+msgstr "Interamente fatturato"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__has_message
 msgid "Has Message"
-msgstr ""
+msgstr "Ha un messaggio"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_invoice_wizard__id
@@ -420,67 +427,67 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_certification.field_certification_wizard__id
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__activity_exception_icon
 msgid "Icon"
-msgstr ""
+msgstr "Icona"
 
 #. module: sale_certification
 #: model:ir.model.fields,help:sale_certification.field_order_certification__activity_exception_icon
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Icona per indicare un'attività con eccezione."
 
 #. module: sale_certification
 #: model:ir.model.fields,help:sale_certification.field_order_certification__message_needaction
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Se selezionato, nuovi messaggi richiedono attenzione."
 
 #. module: sale_certification
 #: model:ir.model.fields,help:sale_certification.field_order_certification__message_has_error
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Se selezionato, alcuni messaggi presentano un errore di consegna."
 
 #. module: sale_certification
 #: model:ir.model.fields,help:sale_certification.field_account_bank_statement_line__retention_invoice
 #: model:ir.model.fields,help:sale_certification.field_account_move__retention_invoice
 #: model:ir.model.fields,help:sale_certification.field_account_payment__retention_invoice
 msgid "Indicates if this invoice is a retention invoice."
-msgstr ""
+msgstr "Indica se questa fattura è una fattura di ritenuta di garanzia."
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__invoice_count
 #: model:ir.model.fields,field_description:sale_certification.field_sale_order__retention_invoice_count
 msgid "Invoice Count"
-msgstr ""
+msgstr "Conteggio fatture"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_line__invoice_lines
 msgid "Invoice Lines"
-msgstr ""
+msgstr "Righe fattura"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_line__invoice_status
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__invoice_status
 msgid "Invoice Status"
-msgstr ""
+msgstr "Stato fattura"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_order_certifications_form
 msgid "Invoiced"
-msgstr ""
+msgstr "Fatturato"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_line__qty_invoiced
 msgid "Invoiced Quantity"
-msgstr ""
+msgstr "Quantità fatturata"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__invoice_ids
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_order_certifications_form
 msgid "Invoices"
-msgstr ""
+msgstr "Fatture"
 
 #. module: sale_certification
 #. odoo-python
@@ -490,31 +497,33 @@ msgid ""
 "Invoices with a retention cannot be modified. Reverse them and invoice the "
 "certification again."
 msgstr ""
+"Le fatture con una ritenuta di garanzia non possono essere modificate. "
+"Stornarle e fatturare nuovamente la certificazione."
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "Invoicing Address:"
-msgstr ""
+msgstr "Indirizzo di fatturazione:"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "Invoicing and Shipping Address:"
-msgstr ""
+msgstr "Indirizzo di fatturazione e spedizione:"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__message_is_follower
 msgid "Is Follower"
-msgstr ""
+msgstr "Segue"
 
 #. module: sale_certification
 #: model:ir.model,name:sale_certification.model_account_move
 msgid "Journal Entry"
-msgstr ""
+msgstr "Registrazione contabile"
 
 #. module: sale_certification
 #: model:ir.model,name:sale_certification.model_account_move_line
 msgid "Journal Item"
-msgstr ""
+msgstr "Movimento contabile"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_invoice_wizard__write_uid
@@ -522,7 +531,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_certification.field_certification_wizard__write_uid
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__write_uid
 msgid "Last Updated by"
-msgstr ""
+msgstr "Ultimo aggiornamento di"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_invoice_wizard__write_date
@@ -530,155 +539,155 @@ msgstr ""
 #: model:ir.model.fields,field_description:sale_certification.field_certification_wizard__write_date
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__write_date
 msgid "Last Updated on"
-msgstr ""
+msgstr "Ultimo aggiornamento il"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__certification_line_ids
 msgid "Lines"
-msgstr ""
+msgstr "Righe"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__message_has_error
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Errore di consegna messaggio"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__message_ids
 msgid "Messages"
-msgstr ""
+msgstr "Messaggi"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "Mitchell Admin"
-msgstr ""
+msgstr "Mitchell Admin"
 
 #. module: sale_certification
 #: model:ir.model,name:sale_certification.model_certification_wizard
 msgid "Modal to Certify an Order"
-msgstr ""
+msgstr "Finestra modale per certificare un ordine"
 
 #. module: sale_certification
 #: model:ir.model,name:sale_certification.model_certification_invoice_wizard
 msgid "Modal to Invoice a Certification"
-msgstr ""
+msgstr "Finestra modale per fatturare una certificazione"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__my_activity_date_deadline
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Scadenza mie attività"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__activity_date_deadline
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "Scadenza prossima attività"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__activity_summary
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "Riepilogo prossima attività"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__activity_type_id
 msgid "Next Activity Type"
-msgstr ""
+msgstr "Tipo prossima attività"
 
 #. module: sale_certification
 #. odoo-python
 #: code:addons/sale_certification/wizard/certification_invoice_wizard.py:0
 #, python-format
 msgid "No certifications selected for invoicing."
-msgstr ""
+msgstr "Nessuna certificazione selezionata per la fatturazione."
 
 #. module: sale_certification
 #. odoo-python
 #: code:addons/sale_certification/models/sale_order.py:0
 #, python-format
 msgid "No retention invoices found for this order."
-msgstr ""
+msgstr "Nessuna fattura di ritenuta di garanzia trovata per questo ordine."
 
 #. module: sale_certification
 #: model:ir.model.fields.selection,name:sale_certification.selection__certification_line__display_type__line_note
 msgid "Note"
-msgstr ""
+msgstr "Nota"
 
 #. module: sale_certification
 #: model:ir.model.fields.selection,name:sale_certification.selection__sale_order_line__certified_status__no
 msgid "Nothing to Certify"
-msgstr ""
+msgstr "Nulla da certificare"
 
 #. module: sale_certification
 #: model:ir.model.fields.selection,name:sale_certification.selection__certification_line__invoice_status__no
 #: model:ir.model.fields.selection,name:sale_certification.selection__order_certification__invoice_status__no
 msgid "Nothing to Invoice"
-msgstr ""
+msgstr "Nulla da fatturare"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__message_needaction_counter
 msgid "Number of Actions"
-msgstr ""
+msgstr "Numero di azioni"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__message_has_error_counter
 msgid "Number of errors"
-msgstr ""
+msgstr "Numero di errori"
 
 #. module: sale_certification
 #: model:ir.model.fields,help:sale_certification.field_order_certification__message_needaction_counter
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Numero di messaggi che richiedono un'azione"
 
 #. module: sale_certification
 #: model:ir.model.fields,help:sale_certification.field_order_certification__message_has_error_counter
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Numero di messaggi con errore di consegna"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_invoice_wizard__order_certification_ids
 msgid "Order Certification"
-msgstr ""
+msgstr "Certificazione ordine"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_wizard__percentage
 #: model:ir.model.fields.selection,name:sale_certification.selection__certification_invoice_wizard__retention_type__percentage
 #: model:ir.model.fields.selection,name:sale_certification.selection__certification_wizard__certification_type__percentage
 msgid "Percentage"
-msgstr ""
+msgstr "Percentuale"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "Previous"
-msgstr ""
+msgstr "Precedente"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_line__product_id
 msgid "Product"
-msgstr ""
+msgstr "Prodotto"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_line__quantity
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "Quantity"
-msgstr ""
+msgstr "Quantità"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_sale_order_line__qty_to_certify
 msgid "Quantity To Certify"
-msgstr ""
+msgstr "Quantità da certificare"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_line__qty_to_invoice
 msgid "Quantity To Invoice"
-msgstr ""
+msgstr "Quantità da fatturare"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__rating_ids
 msgid "Ratings"
-msgstr ""
+msgstr "Valutazioni"
 
 #. module: sale_certification
 #: model:ir.model.fields.selection,name:sale_certification.selection__certification_wizard__certification_type__regular
 msgid "Regular"
-msgstr ""
+msgstr "Regolare"
 
 #. module: sale_certification
 #. odoo-python
@@ -686,92 +695,93 @@ msgstr ""
 #, python-format
 msgid "Reset these retention invoices to draft first: %(names)s"
 msgstr ""
+"Riportare prima in bozza queste fatture di ritenuta di garanzia: %(names)s"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__activity_user_id
 msgid "Responsible User"
-msgstr ""
+msgstr "Utente responsabile"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_account_bank_statement_line__retention_invoice
 #: model:ir.model.fields,field_description:sale_certification.field_account_move__retention_invoice
 #: model:ir.model.fields,field_description:sale_certification.field_account_payment__retention_invoice
 msgid "Retention Invoice"
-msgstr ""
+msgstr "Fattura ritenuta di garanzia"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_account_move_line__retention_invoice_line
 msgid "Retention Invoice Line"
-msgstr ""
+msgstr "Riga fattura ritenuta di garanzia"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.view_order_form_certify
 msgid "Retention Invoices"
-msgstr ""
+msgstr "Fatture ritenute di garanzia"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_invoice_wizard__retention_percentage
 msgid "Retention Percentage"
-msgstr ""
+msgstr "Percentuale ritenuta"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_invoice_wizard__retention_type
 msgid "Retention Type"
-msgstr ""
+msgstr "Tipo ritenuta"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_invoice_wizard__retention_value
 msgid "Retention Value"
-msgstr ""
+msgstr "Valore ritenuta"
 
 #. module: sale_certification
 #. odoo-python
 #: code:addons/sale_certification/models/sale_order.py:0
 #, python-format
 msgid "Retention for Certification %s"
-msgstr ""
+msgstr "Ritenuta di garanzia per certificazione %s"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_wizard__sale_order_ids
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__order_id
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "Sale Order"
-msgstr ""
+msgstr "Ordine di vendita"
 
 #. module: sale_certification
 #: model:ir.model,name:sale_certification.model_sale_advance_payment_inv
 msgid "Sales Advance Payment Invoice"
-msgstr ""
+msgstr "Fattura di acconto vendite"
 
 #. module: sale_certification
 #: model:ir.model,name:sale_certification.model_sale_order
 msgid "Sales Order"
-msgstr ""
+msgstr "Ordine di vendita"
 
 #. module: sale_certification
 #: model:ir.model,name:sale_certification.model_sale_order_line
 msgid "Sales Order Line"
-msgstr ""
+msgstr "Riga ordine di vendita"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_line__sale_line_ids
 msgid "Sales Order Lines"
-msgstr ""
+msgstr "Righe ordine di vendita"
 
 #. module: sale_certification
 #: model:ir.model.fields.selection,name:sale_certification.selection__certification_line__display_type__line_section
 msgid "Section"
-msgstr ""
+msgstr "Sezione"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_line__sequence
 msgid "Sequence"
-msgstr ""
+msgstr "Sequenza"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__state
 msgid "State"
-msgstr ""
+msgstr "Stato"
 
 #. module: sale_certification
 #: model:ir.model.fields,help:sale_certification.field_order_certification__activity_state
@@ -781,16 +791,20 @@ msgid ""
 "Today: Activity date is today\n"
 "Planned: Future activities."
 msgstr ""
+"Stato in base alle attività\n"
+"Scaduta: la data di scadenza è già trascorsa\n"
+"Oggi: la data dell'attività è oggi\n"
+"Pianificata: attività future."
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "Tax ID"
-msgstr ""
+msgstr "Partita IVA"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "Taxes"
-msgstr ""
+msgstr "Imposte"
 
 #. module: sale_certification
 #. odoo-python
@@ -798,40 +812,40 @@ msgstr ""
 #: code:addons/sale_certification/wizard/certification_wizard.py:0
 #, python-format
 msgid "The percentage must be between 0 and 100."
-msgstr ""
+msgstr "La percentuale deve essere compresa tra 0 e 100."
 
 #. module: sale_certification
 #: model:ir.model.fields,help:sale_certification.field_account_move_line__retention_invoice_line
 msgid "The retention invoice line related to this line."
-msgstr ""
+msgstr "La riga della fattura di ritenuta di garanzia collegata a questa riga."
 
 #. module: sale_certification
 #. odoo-python
 #: code:addons/sale_certification/models/sale_order.py:0
 #, python-format
 msgid "These orders are not certifiable: %(names)s"
-msgstr ""
+msgstr "Questi ordini non sono certificabili: %(names)s"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "This Certification"
-msgstr ""
+msgstr "Questa certificazione"
 
 #. module: sale_certification
 #: model:ir.model.fields.selection,name:sale_certification.selection__sale_order_line__certified_status__to_certify
 msgid "To Certify"
-msgstr ""
+msgstr "Da certificare"
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "To Date"
-msgstr ""
+msgstr "Alla data"
 
 #. module: sale_certification
 #: model:ir.model.fields.selection,name:sale_certification.selection__certification_line__invoice_status__to_invoice
 #: model:ir.model.fields.selection,name:sale_certification.selection__order_certification__invoice_status__to_invoice
 msgid "To Invoice"
-msgstr ""
+msgstr "Da fatturare"
 
 #. module: sale_certification
 #. odoo-python
@@ -841,47 +855,49 @@ msgid ""
 "To remove a retention, cancel the invoice and invoice the certification "
 "again without it."
 msgstr ""
+"Per rimuovere una ritenuta di garanzia, annullare la fattura e fatturare "
+"nuovamente la certificazione senza di essa."
 
 #. module: sale_certification
 #: model:ir.model.fields,help:sale_certification.field_order_certification__activity_exception_decoration
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Tipo di attività con eccezione sul record."
 
 #. module: sale_certification
 #: model_terms:ir.ui.view,arch_db:sale_certification.report_certification
 msgid "Unit Price"
-msgstr ""
+msgstr "Prezzo unitario"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_certification_line__product_uom_id
 msgid "Unit of Measure"
-msgstr ""
+msgstr "Unità di misura"
 
 #. module: sale_certification
 #: model:ir.model.fields.selection,name:sale_certification.selection__certification_invoice_wizard__retention_type__value
 msgid "Value"
-msgstr ""
+msgstr "Valore"
 
 #. module: sale_certification
 #: model:ir.model.fields,field_description:sale_certification.field_order_certification__website_message_ids
 msgid "Website Messages"
-msgstr ""
+msgstr "Messaggi sito web"
 
 #. module: sale_certification
 #: model:ir.model.fields,help:sale_certification.field_order_certification__website_message_ids
 msgid "Website communication history"
-msgstr ""
+msgstr "Cronologia comunicazioni sito web"
 
 #. module: sale_certification
 #. odoo-python
 #: code:addons/sale_certification/wizard/certification_wizard.py:0
 #, python-format
 msgid "You must select at least one chapter to certify."
-msgstr ""
+msgstr "È necessario selezionare almeno un capitolo da certificare."
 
 #. module: sale_certification
 #. odoo-python
 #: code:addons/sale_certification/wizard/certification_invoice_wizard.py:0
 #, python-format
 msgid "You must specify a valid retention value."
-msgstr ""
+msgstr "È necessario specificare un valore di ritenuta valido."
